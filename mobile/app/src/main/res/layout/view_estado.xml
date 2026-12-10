@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Componente reutilizable para estados de carga, vacío y error -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/contenedorEstado"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_8"
+    android:paddingVertical="@dimen/space_10"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progresoEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        app:indicatorSize="40dp" />
+
+    <FrameLayout
+        android:id="@+id/marcoIconoEstado"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:background="@drawable/bg_circulo_salvia">
+
+        <ImageView
+            android:id="@+id/iconoEstado"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            app:tint="@color/verde_oliva"
+            tools:src="@drawable/ic_cloud_off" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tituloEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:gravity="center"
+        android:textAppearance="@style/Rancho.Text.TitleSmall"
+        tools:text="@string/error_conexion" />
+
+    <TextView
+        android:id="@+id/mensajeEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_1"
+        android:gravity="center"
+        android:maxWidth="300dp"
+        android:textAppearance="@style/Rancho.Text.BodySmall"
+        tools:text="@string/error_conexion_detalle" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/botonEstado"
+        style="@style/Rancho.Button.Outlined"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:text="@string/reintentar"
+        app:icon="@drawable/ic_refresh" />
+</LinearLayout>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sistema tipográfico de Rancho (IBM Plex Sans, licencia OFL) -->
+
+    <style name="Rancho.Text" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:textColor">@color/grafito</item>
+    </style>
+
+    <style name="Rancho.Text.Display">
+        <item name="fontFamily">@font/ibm_plex_sans_bold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_bold</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <style name="Rancho.Text.Headline">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+    </style>
+
+    <style name="Rancho.Text.Title">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="Rancho.Text.TitleSmall">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Rancho.Text.Body">
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+    </style>
+
+    <style name="Rancho.Text.BodySmall">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/gris_secundario</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+    </style>
+
+    <style name="Rancho.Text.Label">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/gris_secundario</item>
+    </style>
+
+    <style name="Rancho.Text.Number">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <style name="Rancho.Text.NumberLarge" parent="Rancho.Text.Number">
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="Rancho.Text.Mono">
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <style name="Rancho.Text.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Rancho.Text.Nav" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Sobrescritura de la escala Material 3 -->
+    <style name="Rancho.M3.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+    </style>
+    <style name="Rancho.M3.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="Rancho.M3.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+    </style>
+    <style name="Rancho.M3.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+    </style>
+    <style name="Rancho.M3.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+    </style>
+    <style name="Rancho.M3.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+    </style>
+    <style name="Rancho.M3.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+    </style>
+    <style name="Rancho.M3.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+    </style>
+</resources>
