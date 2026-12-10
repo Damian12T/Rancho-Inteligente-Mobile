@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- La sesión (token cifrado) y las fotografías temporales nunca se respaldan. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="rancho_sesion.xml" />
+    <exclude domain="cache" path="." />
+</full-backup-content>
