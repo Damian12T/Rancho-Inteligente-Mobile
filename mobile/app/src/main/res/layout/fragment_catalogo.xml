@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/refrescar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/space_10">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen_pantalla">
+
+            <!-- Saludo -->
+            <TextView
+                android:id="@+id/fechaHoy"
+                style="@style/Rancho.SeccionTitulo"
+                android:layout_marginTop="@dimen/space_2"
+                tools:text="Miércoles, 9 de diciembre" />
+
+            <TextView
+                android:id="@+id/saludo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_1"
+                android:lineSpacingExtra="4sp"
+                android:textAppearance="@style/Rancho.Text.Headline"
+                tools:text="Hola, Ecónomo" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/rol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_etiqueta_dorada"
+                    android:paddingHorizontal="@dimen/space_2"
+                    android:paddingVertical="2dp"
+                    android:textAppearance="@style/Rancho.Text.Label"
+                    android:textColor="@color/advertencia_texto"
+                    tools:text="ADMIN" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_2"
+                    android:text="@string/catalogo_titulo"
+                    android:textAppearance="@style/Rancho.Text.BodySmall" />
+            </LinearLayout>
+
+            <!-- Acceso destacado a Generar pedido -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/tarjetaPedido"
+                style="@style/Rancho.Card.Verde"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_5"
+                android:clickable="true"
+                android:focusable="true"
+                app:rippleColor="#26F6F5EF">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/space_5">
+
+                    <FrameLayout
+                        android:id="@+id/iconoPedido"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_etiqueta_sobre_verde"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="center"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_document_scan"
+                            app:tint="@color/dorado" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tituloPedido"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_4"
+                        android:text="@string/catalogo_cta_titulo"
+                        android:textAppearance="@style/Rancho.Text.Title"
+                        android:textColor="@color/marfil"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/iconoPedido"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/textoPedido"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_1"
+                        android:text="@string/catalogo_cta_texto"
+                        android:textAppearance="@style/Rancho.Text.BodySmall"
+                        android:textColor="@color/sobre_verde_secundario"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="@id/tituloPedido"
+                        app:layout_constraintTop_toBottomOf="@id/tituloPedido" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonComenzar"
+                        style="@style/Rancho.Button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:minHeight="@dimen/area_tactil"
+                        android:text="@string/catalogo_cta_boton"
+                        android:textColor="@color/verde_oscuro"
+                        app:backgroundTint="@color/marfil"
+                        app:icon="@drawable/ic_chevron_right"
+                        app:iconGravity="end"
+                        app:iconPadding="@dimen/space_1"
+                        app:iconTint="@color/verde_oscuro"
+                        app:layout_constraintStart_toStartOf="@id/tituloPedido"
+                        app:layout_constraintTop_toBottomOf="@id/textoPedido"
+                        app:rippleColor="#1A24382C" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Categorías -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_6"
+                android:layout_marginBottom="@dimen/space_3"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/catalogo_categorias"
+                    android:textAppearance="@style/Rancho.Text.Title" />
+
+                <TextView
+                    android:id="@+id/totalCategorias"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/Rancho.Text.BodySmall"
+                    tools:text="142 productos" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/gridCategorias"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="-6dp"
+                android:layoutAnimation="@anim/lista_aparecer"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never"
+                tools:itemCount="6"
+                tools:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+                tools:listitem="@layout/item_categoria"
+                tools:spanCount="2" />
+
+            <include
+                android:id="@+id/estado"
+                layout="@layout/view_estado" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
