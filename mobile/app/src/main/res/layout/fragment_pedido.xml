@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/space_10">
+
+        <LinearLayout
+            android:id="@+id/contenido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen_pantalla">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/pedido_titulo"
+                android:textAppearance="@style/Rancho.Text.Headline" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_1"
+                android:text="@string/pedido_subtitulo"
+                android:textAppearance="@style/Rancho.Text.BodySmall" />
+
+            <!-- ETAPA 1: CONFRONTA -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_5">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_4">
+
+                    <include
+                        android:id="@+id/cabeceraEtapa1"
+                        layout="@layout/view_cabecera_etapa" />
+
+                    <!-- Sin fotografía -->
+                    <LinearLayout
+                        android:id="@+id/bloqueSinFoto"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:orientation="vertical">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/botonCapturar"
+                            style="@style/Rancho.Button"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/pedido_capturar"
+                            app:icon="@drawable/ic_camera"
+                            app:iconGravity="textStart" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/botonGaleria"
+                            style="@style/Rancho.Button.Outlined"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:minHeight="@dimen/alto_boton"
+                            android:text="@string/pedido_galeria_completo"
+                            app:icon="@drawable/ic_image"
+                            app:iconGravity="textStart" />
+                    </LinearLayout>
+
+                    <!-- Preparando fotografía -->
+                    <LinearLayout
+                        android:id="@+id/bloqueProcesandoFoto"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:background="@drawable/bg_campo_menu"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/space_4"
+                        android:visibility="gone">
+
+                        <com.google.android.material.progressindicator.CircularProgressIndicator
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:indeterminate="true"
+                            app:indicatorSize="22dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_3"
+                            android:text="@string/pedido_preparando_foto"
+                            android:textAppearance="@style/Rancho.Text.Body" />
+                    </LinearLayout>
+
+                    <!-- Con fotografía -->
+                    <LinearLayout
+                        android:id="@+id/bloqueConFoto"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        tools:visibility="visible">
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:cardBackgroundColor="@color/camara_fondo"
+                            app:shapeAppearance="@style/Rancho.Shape.Medium"
+                            app:strokeWidth="0dp">
+
+                            <FrameLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="220dp">
+
+                                <ImageView
+                                    android:id="@+id/vistaFoto"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:contentDescription="@string/pedido_confronta"
+                                    android:scaleType="centerCrop" />
+
+                                <View
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="@drawable/bg_degradado_foto" />
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="bottom"
+                                    android:gravity="center_vertical"
+                                    android:orientation="horizontal"
+                                    android:padding="@dimen/space_3">
+
+                                    <ImageView
+                                        android:layout_width="20dp"
+                                        android:layout_height="20dp"
+                                        android:importantForAccessibility="no"
+                                        android:src="@drawable/ic_check_circle"
+                                        app:tint="#7FD196" />
+
+                                    <LinearLayout
+                                        android:layout_width="0dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginStart="@dimen/space_2"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:text="@string/pedido_foto_lista"
+                                            android:textAppearance="@style/Rancho.Text.TitleSmall"
+                                            android:textColor="@color/marfil" />
+
+                                        <TextView
+                                            android:id="@+id/detalleFoto"
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:textAppearance="@style/Rancho.Text.Mono"
+                                            android:textColor="@color/sobre_verde_secundario"
+                                            tools:text="JPEG optimizado · 960 × 1280 px · 214 KB" />
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </FrameLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:orientation="horizontal">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/botonRetomar"
+                                style="@style/Rancho.Button.Tonal"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/pedido_retomar"
+                                app:icon="@drawable/ic_camera" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/botonGaleria2"
+                                style="@style/Rancho.Button.Outlined"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/space_2"
+                                android:layout_weight="1"
+                                android:text="@string/pedido_galeria"
+                                app:icon="@drawable/ic_image" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/botonEliminarFoto"
+                                style="@style/Rancho.Button.Outlined"
+                                android:layout_width="@dimen/area_tactil"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/space_2"
+                                android:contentDescription="@string/pedido_eliminar_foto"
+                                android:paddingStart="12dp"
+                                android:paddingEnd="0dp"
+                                app:icon="@drawable/ic_delete"
+                                app:iconPadding="0dp"
+                                app:iconTint="@color/error" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Separador "o" -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="@dimen/space_4"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <View
+                            style="@style/Rancho.Divisor"
+                            android:layout_width="0dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/space_3"
+                            android:text="@string/pedido_o"
+                            android:textAppearance="@style/Rancho.Text.Label" />
+
+                        <View
+                            style="@style/Rancho.Divisor"
+                            android:layout_width="0dp"
+                            android:layout_weight="1" />
+                    </LinearLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/campoComensales"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/pedido_comensales"
+                        app:helperText="@string/pedido_comensales_ayuda"
+                        app:startIconDrawable="@drawable/ic_people">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/editComensales"
+                            style="@style/Rancho.Input.Texto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:imeOptions="actionNext"
+                            android:inputType="number"
+                            android:maxLength="5"
+                            android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Sensores -->
+                    <include
+                        android:id="@+id/tarjetaSensores"
+                        layout="@layout/view_tarjeta_sensores"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ETAPA 2: MENÚ DEL DÍA -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_3">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_4">
+
+                    <include
+                        android:id="@+id/cabeceraEtapa2"
+                        layout="@layout/view_cabecera_etapa" />
+
+                    <TextView
+                        android:id="@+id/errorMenu"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_2"
+                        android:text="@string/pedido_error_menu"
+                        android:textAppearance="@style/Rancho.Text.BodySmall"
+                        android:textColor="@color/error"
+                        android:visibility="gone" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/campoDesayuno"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:hint="@string/comida_desayuno"
+                        app:placeholderText="@string/pedido_desayuno_hint"
+                        app:startIconDrawable="@drawable/ic_sunrise">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/editDesayuno"
+                            style="@style/Rancho.Input.Texto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="top"
+                            android:inputType="textMultiLine|textCapSentences"
+                            android:minLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/campoAlmuerzo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_3"
+                        android:hint="@string/comida_almuerzo"
+                        app:placeholderText="@string/pedido_almuerzo_hint"
+                        app:startIconDrawable="@drawable/ic_restaurant">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/editAlmuerzo"
+                            style="@style/Rancho.Input.Texto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="top"
+                            android:inputType="textMultiLine|textCapSentences"
+                            android:minLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/campoMerienda"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_3"
+                        android:hint="@string/comida_merienda"
+                        app:placeholderText="@string/pedido_merienda_hint"
+                        app:startIconDrawable="@drawable/ic_moon">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/editMerienda"
+                            style="@style/Rancho.Input.Texto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="top"
+                            android:inputType="textMultiLine|textCapSentences"
+                            android:minLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ETAPA 3: GENERAR -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_3">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_4">
+
+                    <include
+                        android:id="@+id/cabeceraEtapa3"
+                        layout="@layout/view_cabecera_etapa" />
+
+                    <LinearLayout
+                        android:id="@+id/bannerErrorEnvio"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:background="@drawable/bg_banner_error"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/space_3"
+                        android:visibility="gone"
+                        tools:visibility="visible">
+
+                        <ImageView
+                            android:id="@+id/iconoErrorEnvio"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_warning"
+                            app:tint="@color/error" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_3"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tituloErrorEnvio"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/pedido_error_titulo"
+                                android:textAppearance="@style/Rancho.Text.TitleSmall"
+                                android:textColor="@color/error" />
+
+                            <TextView
+                                android:id="@+id/textoErrorEnvio"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:textAppearance="@style/Rancho.Text.BodySmall"
+                                android:textColor="@color/grafito"
+                                tools:text="No se pudo conectar con el servidor. Tus datos se conservaron." />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonGenerar"
+                        style="@style/Rancho.Button.Destacado"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:text="@string/pedido_generar"
+                        app:icon="@drawable/ic_receipt"
+                        app:iconGravity="textStart" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Procesamiento -->
+    <FrameLayout
+        android:id="@+id/capaProceso"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_overlay_proceso"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone"
+        tools:visibility="gone">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginHorizontal="@dimen/space_8">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/space_6"
+                android:paddingVertical="@dimen/space_8">
+
+                <FrameLayout
+                    android:layout_width="88dp"
+                    android:layout_height="88dp">
+
+                    <com.google.android.material.progressindicator.CircularProgressIndicator
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:indeterminate="true"
+                        app:indicatorColor="@color/verde_profundo"
+                        app:indicatorSize="88dp"
+                        app:trackColor="@color/verde_salvia"
+                        app:trackThickness="4dp" />
+
+                    <ImageView
+                        android:id="@+id/logoProceso"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_rancho_logo" />
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_6"
+                    android:gravity="center"
+                    android:text="@string/pedido_procesando"
+                    android:textAppearance="@style/Rancho.Text.Title" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:gravity="center"
+                    android:text="@string/pedido_procesando_detalle"
+                    android:textAppearance="@style/Rancho.Text.Body"
+                    android:textColor="@color/gris_secundario" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:gravity="center"
+                    android:text="@string/pedido_procesando_nota"
+                    android:textAppearance="@style/Rancho.Text.Label" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+</FrameLayout>
