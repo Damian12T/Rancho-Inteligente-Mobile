@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_6"
+    android:paddingTop="@dimen/space_2">
+
+    <LinearLayout
+        android:id="@+id/filaCargando"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingVertical="@dimen/space_3">
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            app:indicatorSize="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_3"
+            android:text="@string/servidor_consultando"
+            android:textAppearance="@style/Rancho.Text.Body" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bloqueResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/puntoEstado"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/bg_punto_estado" />
+
+            <TextView
+                android:id="@+id/textoEstadoServidor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:textAppearance="@style/Rancho.Text.TitleSmall"
+                tools:text="@string/servidor_en_linea" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/detalleServidor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_3"
+            android:background="@drawable/bg_campo_menu"
+            android:lineSpacingExtra="4sp"
+            android:padding="@dimen/space_3"
+            android:textAppearance="@style/Rancho.Text.Mono"
+            android:textColor="@color/grafito"
+            tools:text="status: ok\nversion: 1.0.0" />
+    </LinearLayout>
+</LinearLayout>
