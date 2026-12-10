@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/marfil"
+    android:orientation="vertical"
+    tools:context=".activities.MenuDetalleActivity">
+
+    <!-- Encabezado verde con fecha y total de raciones -->
+    <LinearLayout
+        android:id="@+id/encabezado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/verde_profundo"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/space_5">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            style="@style/Rancho.Toolbar.Verde"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:theme="@style/Rancho.ToolbarOverlay.Verde"
+            app:navigationContentDescription="@string/volver"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:title="@string/detalle_titulo" />
+
+        <TextView
+            android:id="@+id/fecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margen_pantalla"
+            android:textAppearance="@style/Rancho.Text.Headline"
+            android:textColor="@color/marfil"
+            tools:text="Martes, 31 de marzo de 2026" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margen_pantalla"
+            android:layout_marginTop="@dimen/space_4"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <include
+                android:id="@+id/kpiDesayuno"
+                layout="@layout/view_kpi_comida"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/kpiAlmuerzo"
+                layout="@layout/view_kpi_comida"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/kpiMerienda"
+                layout="@layout/view_kpi_comida"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/kpiTotal"
+                layout="@layout/view_kpi_comida"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:layout_weight="1" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/space_4">
+
+        <LinearLayout
+            android:id="@+id/secciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen_pantalla"
+            android:paddingTop="@dimen/space_5">
+
+            <include
+                android:id="@+id/seccionDesayuno"
+                layout="@layout/view_seccion_comida" />
+
+            <include
+                android:id="@+id/seccionAlmuerzo"
+                layout="@layout/view_seccion_comida" />
+
+            <include
+                android:id="@+id/seccionMerienda"
+                layout="@layout/view_seccion_comida" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/barraAccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_borde_superior"
+        android:paddingHorizontal="@dimen/margen_pantalla"
+        android:paddingTop="@dimen/space_3"
+        android:paddingBottom="@dimen/space_3">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonUsar"
+            style="@style/Rancho.Button.Destacado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/detalle_usar_menu"
+            app:icon="@drawable/ic_edit_note"
+            app:iconGravity="textStart" />
+    </LinearLayout>
+</LinearLayout>
