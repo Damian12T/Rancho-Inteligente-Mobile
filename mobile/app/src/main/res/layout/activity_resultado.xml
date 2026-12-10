@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/marfil"
+    android:orientation="vertical"
+    tools:context=".activities.ResultadoActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="64dp"
+        app:menu="@menu/menu_resultado"
+        app:navigationContentDescription="@string/volver"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:subtitleTextAppearance="@style/Rancho.M3.BodySmall"
+        app:title="@string/resultado_titulo"
+        tools:subtitle="Generado el miércoles, 9 de diciembre" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:id="@+id/contenido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen_pantalla"
+            android:paddingTop="@dimen/space_1"
+            android:paddingBottom="@dimen/space_8">
+
+            <!-- Presupuesto -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/tarjetaPresupuesto"
+                style="@style/Rancho.Card.Verde"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_5">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <View
+                            android:layout_width="16dp"
+                            android:layout_height="2dp"
+                            android:background="@drawable/bg_linea_dorada" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_2"
+                            android:text="@string/resultado_presupuesto"
+                            android:textAppearance="@style/Rancho.Text.Label"
+                            android:textColor="@color/sobre_verde_secundario" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/total"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_2"
+                        android:textAppearance="@style/Rancho.Text.Display"
+                        android:textColor="@color/marfil"
+                        android:textSize="40sp"
+                        tools:text="$1,248.65" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="USD"
+                        android:textAppearance="@style/Rancho.Text.Mono"
+                        android:textColor="@color/dorado"
+                        tools:ignore="HardcodedText" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:background="#26F6F5EF" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/resultado_materiales"
+                                android:textAppearance="@style/Rancho.Text.Label"
+                                android:textColor="@color/sobre_verde_secundario"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/numMateriales"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/Rancho.Text.NumberLarge"
+                                android:textColor="@color/marfil"
+                                tools:text="28" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/resultado_raciones"
+                                android:textAppearance="@style/Rancho.Text.Label"
+                                android:textColor="@color/sobre_verde_secundario"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/numRaciones"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/Rancho.Text.NumberLarge"
+                                android:textColor="@color/marfil"
+                                tools:text="300" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Comensales -->
+            <TextView
+                style="@style/Rancho.SeccionTitulo"
+                android:layout_marginTop="@dimen/space_5"
+                android:text="@string/resultado_comensales" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <include
+                    android:id="@+id/comDesayuno"
+                    layout="@layout/view_indicador_comida"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/comAlmuerzo"
+                    layout="@layout/view_indicador_comida"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_2"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/comMerienda"
+                    layout="@layout/view_indicador_comida"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_2"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <!-- Advertencias -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/tarjetaAdvertencias"
+                style="@style/Rancho.Card.Advertencia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_4">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_warning"
+                            app:tint="@color/advertencia" />
+
+                        <TextView
+                            android:id="@+id/tituloAdvertencias"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_2"
+                            android:text="@string/resultado_advertencias"
+                            android:textAppearance="@style/Rancho.Text.TitleSmall"
+                            android:textColor="@color/advertencia_texto" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/listaAdvertencias"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_2"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Resumen del análisis -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/tarjetaResumen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_4">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <FrameLayout
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:background="@drawable/bg_etiqueta">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="center"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/ic_document_scan"
+                                app:tint="@color/verde_profundo" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_3"
+                            android:text="@string/resultado_resumen_ia"
+                            android:textAppearance="@style/Rancho.Text.TitleSmall" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/resumenIa"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_3"
+                        android:ellipsize="end"
+                        android:maxLines="4"
+                        android:textAppearance="@style/Rancho.Text.Body"
+                        android:textColor="@color/grafito"
+                        android:textIsSelectable="false"
+                        tools:text="Se detectaron 100 comensales por comida..." />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonVerMas"
+                        style="@style/Rancho.Button.Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="-12dp"
+                        android:text="@string/resultado_ver_mas"
+                        android:visibility="gone"
+                        app:icon="@drawable/ic_expand_more"
+                        app:iconGravity="end"
+                        tools:visibility="visible" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Lista de materiales -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_6"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/resultado_lista"
+                    android:textAppearance="@style/Rancho.Text.Title" />
+
+                <TextView
+                    android:id="@+id/textoAvance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/Rancho.Text.Mono"
+                    android:textColor="@color/exito"
+                    tools:text="3 de 28 adquiridos" />
+            </LinearLayout>
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/barraAvance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:max="100" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoFiltro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                app:endIconMode="clear_text"
+                app:hintEnabled="false"
+                app:startIconDrawable="@drawable/ic_search">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editFiltro"
+                    style="@style/Rancho.Input.Texto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/resultado_buscar"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text|textNoSuggestions"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="-20dp"
+                android:layout_marginTop="@dimen/space_2"
+                android:clipToPadding="false"
+                android:paddingHorizontal="@dimen/margen_pantalla"
+                android:scrollbars="none">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipsCategorias"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:selectionRequired="true"
+                    app:singleLine="true"
+                    app:singleSelection="true" />
+            </HorizontalScrollView>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/listaMateriales"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never"
+                tools:itemCount="4"
+                tools:listitem="@layout/item_material" />
+
+            <include
+                android:id="@+id/estado"
+                layout="@layout/view_estado" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonCompartir"
+                style="@style/Rancho.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:minHeight="@dimen/alto_boton"
+                android:text="@string/resultado_compartir"
+                app:icon="@drawable/ic_share"
+                app:iconGravity="textStart" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

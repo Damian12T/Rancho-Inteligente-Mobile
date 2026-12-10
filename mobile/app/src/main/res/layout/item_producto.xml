@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_2">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/space_4">
+
+        <TextView
+            android:id="@+id/inicial"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_etiqueta"
+            android:gravity="center"
+            android:textAppearance="@style/Rancho.Text.TitleSmall"
+            android:textColor="@color/verde_oliva"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="A" />
+
+        <TextView
+            android:id="@+id/especie"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_3"
+            android:layout_marginEnd="@dimen/space_3"
+            android:textAppearance="@style/Rancho.Text.TitleSmall"
+            app:layout_constraintEnd_toStartOf="@id/precio"
+            app:layout_constraintStart_toEndOf="@id/inicial"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Arroz" />
+
+        <TextView
+            android:id="@+id/unidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1"
+            android:background="@drawable/bg_etiqueta"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="1dp"
+            android:textAppearance="@style/Rancho.Text.Label"
+            android:textColor="@color/verde_oliva"
+            android:textSize="10sp"
+            app:layout_constraintStart_toStartOf="@id/especie"
+            app:layout_constraintTop_toBottomOf="@id/especie"
+            tools:text="LIBRA" />
+
+        <TextView
+            android:id="@+id/precio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/Rancho.Text.NumberLarge"
+            android:textColor="@color/verde_profundo"
+            android:textSize="19sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="$0.50" />
+
+        <TextView
+            android:id="@+id/porUnidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/Rancho.Text.BodySmall"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/precio"
+            tools:text="por libra" />
+
+        <View
+            android:id="@+id/divisor"
+            style="@style/Rancho.Divisor"
+            android:layout_width="0dp"
+            android:layout_marginTop="@dimen/space_3"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/especie"
+            app:layout_constraintTop_toBottomOf="@id/barrera" />
+
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/barrera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:barrierDirection="bottom"
+            app:constraint_referenced_ids="unidad,porUnidad,inicial" />
+
+        <ImageView
+            android:id="@+id/iconoConsumo"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_people"
+            app:layout_constraintBottom_toBottomOf="@id/consumo"
+            app:layout_constraintStart_toStartOf="@id/especie"
+            app:layout_constraintTop_toTopOf="@id/consumo"
+            app:tint="@color/verde_oliva" />
+
+        <TextView
+            android:id="@+id/consumo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_2"
+            android:layout_marginTop="@dimen/space_3"
+            android:textAppearance="@style/Rancho.Text.Mono"
+            android:textColor="@color/grafito"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iconoConsumo"
+            app:layout_constraintTop_toBottomOf="@id/divisor"
+            tools:text="40.03 libras / 100 raciones" />
+
+        <TextView
+            android:id="@+id/detalle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/Rancho.Text.BodySmall"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/consumo"
+            app:layout_constraintTop_toBottomOf="@id/consumo"
+            tools:text="Promedio $0.50 · Actualizado 31 mar 2026" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

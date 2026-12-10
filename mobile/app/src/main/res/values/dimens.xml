@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Espaciado en múltiplos de 4 dp -->
+    <dimen name="space_1">4dp</dimen>
+    <dimen name="space_2">8dp</dimen>
+    <dimen name="space_3">12dp</dimen>
+    <dimen name="space_4">16dp</dimen>
+    <dimen name="space_5">20dp</dimen>
+    <dimen name="space_6">24dp</dimen>
+    <dimen name="space_8">32dp</dimen>
+    <dimen name="space_10">40dp</dimen>
+
+    <dimen name="margen_pantalla">20dp</dimen>
+    <dimen name="radio_tarjeta">16dp</dimen>
+    <dimen name="radio_pequeno">10dp</dimen>
+    <dimen name="radio_boton">12dp</dimen>
+    <dimen name="alto_boton">52dp</dimen>
+    <dimen name="area_tactil">48dp</dimen>
+    <dimen name="icono_pequeno">18dp</dimen>
+    <dimen name="icono">24dp</dimen>
+    <dimen name="borde_fino">1dp</dimen>
+    <dimen name="alto_navegacion">68dp</dimen>
+</resources>

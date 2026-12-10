@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indicador compacto sobre fondo verde: etiqueta + valor -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_etiqueta_sobre_verde"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_2"
+    android:paddingVertical="@dimen/space_2">
+
+    <TextView
+        android:id="@+id/etiqueta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAppearance="@style/Rancho.Text.Label"
+        android:textColor="@color/sobre_verde_secundario"
+        android:textSize="10sp"
+        tools:text="Desayuno" />
+
+    <TextView
+        android:id="@+id/valor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textAppearance="@style/Rancho.Text.NumberLarge"
+        android:textColor="@color/marfil"
+        android:textSize="20sp"
+        tools:text="258" />
+</LinearLayout>

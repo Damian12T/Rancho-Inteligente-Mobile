@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sección de una comida en el detalle del menú -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_4">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_etiqueta">
+
+                <ImageView
+                    android:id="@+id/icono"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    app:tint="@color/verde_profundo"
+                    tools:src="@drawable/ic_sunrise" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/titulo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_3"
+                android:layout_weight="1"
+                android:textAppearance="@style/Rancho.Text.Title"
+                tools:text="Desayuno" />
+
+            <TextView
+                android:id="@+id/comensales"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_etiqueta_dorada"
+                android:paddingHorizontal="@dimen/space_2"
+                android:paddingVertical="2dp"
+                android:textAppearance="@style/Rancho.Text.Mono"
+                android:textColor="@color/advertencia_texto"
+                tools:text="258 comensales" />
+        </LinearLayout>
+
+        <View
+            style="@style/Rancho.Divisor"
+            android:layout_marginTop="@dimen/space_3" />
+
+        <TextView
+            android:id="@+id/contenido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_3"
+            android:lineSpacingExtra="6sp"
+            android:textAppearance="@style/Rancho.Text.Body"
+            android:textIsSelectable="true"
+            tools:text="Seco de carne de cerdo, yuca, huevo frito\nJugo de tomate de árbol. Café" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

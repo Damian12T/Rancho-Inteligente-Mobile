@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta institucional -->
+    <color name="verde_profundo">#24382C</color>
+    <color name="verde_oscuro">#17291F</color>
+    <color name="verde_oliva">#526548</color>
+    <color name="verde_salvia">#E2E8DC</color>
+    <color name="verde_salvia_suave">#EEF1EA</color>
+    <color name="marfil">#F6F5EF</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="grafito">#242B26</color>
+    <color name="gris_secundario">#6C756E</color>
+    <color name="gris_borde">#DCE0D8</color>
+    <color name="gris_deshabilitado">#B9BFB7</color>
+    <color name="dorado">#B49A64</color>
+    <color name="dorado_suave">#F3ECDD</color>
+
+    <!-- Estados -->
+    <color name="exito">#39834D</color>
+    <color name="exito_fondo">#E4F0E6</color>
+    <color name="advertencia">#B88024</color>
+    <color name="advertencia_texto">#7A5414</color>
+    <color name="advertencia_fondo">#FBF2E1</color>
+    <color name="advertencia_borde">#EBD3A6</color>
+    <color name="error">#B44444</color>
+    <color name="error_fondo">#F8E6E4</color>
+
+    <!-- Superficies sobre verde -->
+    <color name="sobre_verde">#F6F5EF</color>
+    <color name="sobre_verde_secundario">#B7C3B5</color>
+    <color name="verde_overlay">#CC17291F</color>
+    <color name="camara_fondo">#0E1712</color>
+    <color name="camara_mascara">#99000000</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

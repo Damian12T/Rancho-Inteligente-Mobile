@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Botones -->
+    <style name="Rancho.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/alto_boton</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:textAppearance">@style/Rancho.Text.Button</item>
+        <item name="backgroundTint">@color/selector_boton_primario</item>
+        <item name="android:textColor">@color/marfil</item>
+        <item name="iconTint">@color/marfil</item>
+        <item name="iconPadding">10dp</item>
+        <item name="iconSize">20dp</item>
+        <item name="shapeAppearance">@style/Rancho.Shape.Button</item>
+        <item name="rippleColor">#33F6F5EF</item>
+    </style>
+
+    <!-- Acción principal destacada (Generar lista) -->
+    <style name="Rancho.Button.Destacado">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Rancho.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/area_tactil</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAppearance">@style/Rancho.Text.Button</item>
+        <item name="android:textColor">@color/verde_profundo</item>
+        <item name="iconTint">@color/verde_profundo</item>
+        <item name="iconSize">20dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="strokeColor">@color/gris_borde</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="shapeAppearance">@style/Rancho.Shape.Button</item>
+        <item name="rippleColor">#1A24382C</item>
+    </style>
+
+    <style name="Rancho.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">@dimen/area_tactil</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAppearance">@style/Rancho.Text.Button</item>
+        <item name="android:textColor">@color/verde_oscuro</item>
+        <item name="iconTint">@color/verde_oscuro</item>
+        <item name="iconSize">20dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="backgroundTint">@color/verde_salvia</item>
+        <item name="shapeAppearance">@style/Rancho.Shape.Button</item>
+    </style>
+
+    <style name="Rancho.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/area_tactil</item>
+        <item name="android:textAppearance">@style/Rancho.Text.Button</item>
+        <item name="android:textColor">@color/verde_profundo</item>
+        <item name="iconTint">@color/verde_profundo</item>
+    </style>
+
+    <style name="Rancho.Button.Text.Peligro">
+        <item name="android:textColor">@color/error</item>
+        <item name="iconTint">@color/error</item>
+        <item name="rippleColor">#1AB44444</item>
+    </style>
+
+    <style name="Rancho.Button.Icono" parent="Widget.Material3.Button.IconButton">
+        <item name="iconTint">@color/verde_profundo</item>
+        <item name="android:minWidth">@dimen/area_tactil</item>
+        <item name="android:minHeight">@dimen/area_tactil</item>
+    </style>
+
+    <!-- Campos -->
+    <style name="Rancho.Input" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radio_boton</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radio_boton</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radio_boton</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radio_boton</item>
+        <item name="boxStrokeColor">@color/selector_borde_campo</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxBackgroundColor">@color/blanco</item>
+        <item name="hintTextColor">@color/verde_profundo</item>
+        <item name="startIconTint">@color/verde_oliva</item>
+        <item name="endIconTint">@color/gris_secundario</item>
+        <item name="errorTextColor">@color/error</item>
+        <item name="boxStrokeErrorColor">@color/error</item>
+        <item name="errorIconTint">@color/error</item>
+        <item name="hintTextAppearance">@style/Rancho.M3.BodySmall</item>
+        <item name="errorTextAppearance">@style/Rancho.M3.BodySmall</item>
+        <item name="helperTextTextAppearance">@style/Rancho.M3.BodySmall</item>
+    </style>
+
+    <style name="Rancho.Input.Texto" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textAppearance">@style/Rancho.Text.Body</item>
+        <item name="android:textColor">@color/grafito</item>
+    </style>
+
+    <!-- Tarjetas -->
+    <style name="Rancho.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/blanco</item>
+        <item name="strokeColor">@color/gris_borde</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="shapeAppearance">@style/Rancho.Shape.Card</item>
+        <item name="rippleColor">#1424382C</item>
+    </style>
+
+    <style name="Rancho.Card.Verde">
+        <item name="cardBackgroundColor">@color/verde_profundo</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Rancho.Card.Salvia">
+        <item name="cardBackgroundColor">@color/verde_salvia_suave</item>
+        <item name="strokeColor">@color/verde_salvia</item>
+    </style>
+
+    <style name="Rancho.Card.Advertencia">
+        <item name="cardBackgroundColor">@color/advertencia_fondo</item>
+        <item name="strokeColor">@color/advertencia_borde</item>
+    </style>
+
+    <!-- Chips -->
+    <style name="Rancho.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/selector_chip_fondo</item>
+        <item name="android:textColor">@color/selector_chip_texto</item>
+        <item name="chipStrokeColor">@color/selector_chip_borde</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:textAppearance">@style/Rancho.M3.LabelMedium</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="shapeAppearance">@style/Rancho.Shape.Small</item>
+    </style>
+
+    <!-- Barra superior -->
+    <style name="Rancho.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/Rancho.M3.Title</item>
+        <item name="subtitleTextAppearance">@style/Rancho.M3.BodySmall</item>
+        <item name="titleTextColor">@color/grafito</item>
+        <item name="subtitleTextColor">@color/gris_secundario</item>
+        <item name="navigationIconTint">@color/verde_profundo</item>
+    </style>
+
+    <style name="Rancho.Toolbar.Verde">
+        <item name="titleTextColor">@color/marfil</item>
+        <item name="subtitleTextColor">@color/sobre_verde_secundario</item>
+        <item name="navigationIconTint">@color/marfil</item>
+    </style>
+
+    <style name="Rancho.ToolbarOverlay.Verde" parent="ThemeOverlay.Material3.Dark.ActionBar">
+        <item name="colorControlNormal">@color/marfil</item>
+    </style>
+
+    <!-- Navegación inferior -->
+    <style name="Rancho.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="itemIconTint">@color/selector_nav</item>
+        <item name="itemTextColor">@color/selector_nav</item>
+        <item name="itemActiveIndicatorStyle">@style/Rancho.BottomNav.Indicador</item>
+        <item name="itemTextAppearanceActive">@style/Rancho.Text.Nav</item>
+        <item name="itemTextAppearanceInactive">@style/Rancho.Text.Nav</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Rancho.BottomNav.Indicador" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/verde_salvia</item>
+    </style>
+
+    <!-- Diálogos -->
+    <style name="Rancho.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/verde_profundo</item>
+        <item name="colorSurface">@color/blanco</item>
+        <item name="colorSurfaceContainerHigh">@color/blanco</item>
+        <item name="shapeAppearanceOverlay">@style/Rancho.Shape.Large</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Rancho.Dialog.Title</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/Rancho.Dialog.Body</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Rancho.Button.Text</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Rancho.Dialog.Negativo</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Rancho.Button.Text</item>
+    </style>
+
+    <style name="Rancho.Dialog.Title" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textAppearance">@style/Rancho.M3.Title</item>
+        <item name="android:textColor">@color/grafito</item>
+    </style>
+
+    <style name="Rancho.Dialog.Body" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:textAppearance">@style/Rancho.M3.BodyMedium</item>
+        <item name="android:textColor">@color/gris_secundario</item>
+    </style>
+
+    <style name="Rancho.Dialog.Negativo" parent="Rancho.Button.Text">
+        <item name="android:textColor">@color/gris_secundario</item>
+    </style>
+
+    <!-- Snackbar -->
+    <style name="Rancho.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/verde_oscuro</item>
+        <item name="shapeAppearance">@style/Rancho.Shape.Medium</item>
+    </style>
+
+    <style name="Rancho.Snackbar.Text" parent="Widget.Material3.Snackbar.TextView">
+        <item name="android:textColor">@color/marfil</item>
+        <item name="android:textAppearance">@style/Rancho.M3.BodyMedium</item>
+    </style>
+
+    <style name="Rancho.Snackbar.Button" parent="Widget.Material3.Button.TextButton.Snackbar">
+        <item name="android:textColor">@color/dorado</item>
+    </style>
+
+    <!-- Progreso -->
+    <style name="Rancho.Progress" parent="Widget.Material3.CircularProgressIndicator">
+        <item name="indicatorColor">@color/verde_profundo</item>
+        <item name="trackColor">@color/verde_salvia</item>
+        <item name="trackThickness">4dp</item>
+        <item name="trackCornerRadius">2dp</item>
+    </style>
+
+    <style name="Rancho.ProgressLinear" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="indicatorColor">@color/exito</item>
+        <item name="trackColor">@color/verde_salvia</item>
+        <item name="trackThickness">6dp</item>
+        <item name="trackCornerRadius">3dp</item>
+    </style>
+
+    <style name="Rancho.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup</item>
+    </style>
+
+    <!-- Bloques reutilizables de texto -->
+    <style name="Rancho.SeccionTitulo" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/Rancho.Text.Label</item>
+    </style>
+
+    <style name="Rancho.ValorSensor" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textAppearance">@style/Rancho.Text.Mono</item>
+        <item name="android:textColor">@color/grafito</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="Rancho.Divisor" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/gris_borde</item>
+    </style>
+</resources>

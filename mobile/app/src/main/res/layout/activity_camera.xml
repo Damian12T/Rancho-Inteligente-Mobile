@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/camara_fondo"
+    tools:context=".activities.CameraActivity">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/vistaPrevia"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:scaleType="fillCenter" />
+
+    <com.toscano.rancho.camera.MarcoDocumentoView
+        android:id="@+id/marco"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Controles de captura -->
+    <LinearLayout
+        android:id="@+id/capaCaptura"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/barraSuperior"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_3"
+            android:paddingTop="@dimen/space_2">
+
+            <ImageButton
+                android:id="@+id/botonCerrar"
+                android:layout_width="@dimen/area_tactil"
+                android:layout_height="@dimen/area_tactil"
+                android:background="@drawable/bg_boton_circular_camara"
+                android:contentDescription="@string/volver"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/marfil" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/camara_titulo"
+                android:textAppearance="@style/Rancho.Text.TitleSmall"
+                android:textColor="@color/marfil" />
+
+            <ImageButton
+                android:id="@+id/botonFlash"
+                android:layout_width="@dimen/area_tactil"
+                android:layout_height="@dimen/area_tactil"
+                android:background="@drawable/bg_boton_circular_camara"
+                android:contentDescription="@string/camara_flash"
+                android:src="@drawable/ic_flash_off"
+                app:tint="@color/marfil" />
+        </LinearLayout>
+
+        <!-- Nivelación y estabilidad -->
+        <LinearLayout
+            android:id="@+id/pildoraSensores"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/space_3"
+            android:background="@drawable/bg_pildora_camara"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/space_2"
+            android:paddingTop="6dp"
+            android:paddingEnd="@dimen/space_4"
+            android:paddingBottom="6dp">
+
+            <com.toscano.rancho.sensors.NivelView
+                android:id="@+id/nivel"
+                android:layout_width="36dp"
+                android:layout_height="36dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textoNivel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/Rancho.Text.TitleSmall"
+                    android:textColor="@color/marfil"
+                    android:textSize="13sp"
+                    tools:text="Nivelado para capturar" />
+
+                <TextView
+                    android:id="@+id/textoEstabilidad"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/Rancho.Text.Mono"
+                    android:textColor="@color/sobre_verde_secundario"
+                    tools:text="Estable" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/instruccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/space_10"
+            android:layout_marginBottom="@dimen/space_4"
+            android:gravity="center"
+            android:text="@string/camara_instruccion"
+            android:textAppearance="@style/Rancho.Text.BodySmall"
+            android:textColor="@color/marfil" />
+
+        <FrameLayout
+            android:id="@+id/barraInferior"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/space_8"
+            android:paddingBottom="@dimen/space_6">
+
+            <ImageButton
+                android:id="@+id/botonGaleria"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_gravity="start|center_vertical"
+                android:background="@drawable/bg_boton_circular_camara"
+                android:contentDescription="@string/pedido_galeria"
+                android:src="@drawable/ic_image"
+                app:tint="@color/marfil" />
+
+            <ImageButton
+                android:id="@+id/botonCapturar"
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_obturador"
+                android:contentDescription="@string/camara_capturar" />
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progresoCaptura"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="@color/dorado"
+                app:indicatorSize="84dp"
+                app:trackColor="@android:color/transparent"
+                app:trackThickness="3dp" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Revisión de la captura -->
+    <LinearLayout
+        android:id="@+id/capaRevision"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/camara_fondo"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tituloRevision"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/space_5"
+            android:paddingBottom="@dimen/space_3"
+            android:text="@string/camara_revisar"
+            android:textAppearance="@style/Rancho.Text.TitleSmall"
+            android:textColor="@color/marfil" />
+
+        <ImageView
+            android:id="@+id/imagenRevision"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="@dimen/space_4"
+            android:layout_weight="1"
+            android:contentDescription="@string/pedido_confronta"
+            android:scaleType="fitCenter" />
+
+        <LinearLayout
+            android:id="@+id/accionesRevision"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/space_5">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonRetomar"
+                style="@style/Rancho.Button.Outlined"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="@dimen/alto_boton"
+                android:text="@string/pedido_retomar"
+                android:textColor="@color/marfil"
+                app:backgroundTint="@android:color/transparent"
+                app:icon="@drawable/ic_camera"
+                app:iconTint="@color/marfil"
+                app:strokeColor="#66F6F5EF" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonUsar"
+                style="@style/Rancho.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_3"
+                android:layout_weight="1.3"
+                android:text="@string/camara_usar_foto"
+                android:textColor="@color/verde_oscuro"
+                app:backgroundTint="@color/marfil"
+                app:icon="@drawable/ic_check"
+                app:iconTint="@color/verde_oscuro" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

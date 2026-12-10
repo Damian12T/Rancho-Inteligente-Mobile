@@ -1,0 +1,110 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Rancho" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde_profundo</item>
+        <item name="colorOnPrimary">@color/marfil</item>
+        <item name="colorPrimaryContainer">@color/verde_salvia</item>
+        <item name="colorOnPrimaryContainer">@color/verde_oscuro</item>
+        <item name="colorSecondary">@color/verde_oliva</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="colorSecondaryContainer">@color/verde_salvia</item>
+        <item name="colorOnSecondaryContainer">@color/verde_oscuro</item>
+        <item name="colorTertiary">@color/dorado</item>
+        <item name="colorOnTertiary">@color/verde_oscuro</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/blanco</item>
+        <item name="colorErrorContainer">@color/error_fondo</item>
+        <item name="android:colorBackground">@color/marfil</item>
+        <item name="colorOnBackground">@color/grafito</item>
+        <item name="colorSurface">@color/blanco</item>
+        <item name="colorOnSurface">@color/grafito</item>
+        <item name="colorOnSurfaceVariant">@color/gris_secundario</item>
+        <item name="colorSurfaceVariant">@color/verde_salvia_suave</item>
+        <item name="colorSurfaceContainerLowest">@color/blanco</item>
+        <item name="colorSurfaceContainerLow">@color/blanco</item>
+        <item name="colorSurfaceContainer">@color/blanco</item>
+        <item name="colorSurfaceContainerHigh">@color/blanco</item>
+        <item name="colorSurfaceContainerHighest">@color/verde_salvia_suave</item>
+        <item name="colorOutline">@color/gris_borde</item>
+        <item name="colorOutlineVariant">@color/gris_borde</item>
+
+        <item name="android:windowBackground">@color/marfil</item>
+        <item name="android:statusBarColor" tools:targetApi="34">@android:color/transparent</item>
+        <item name="android:navigationBarColor" tools:targetApi="34">@android:color/transparent</item>
+
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="textAppearanceHeadlineSmall">@style/Rancho.M3.Headline</item>
+        <item name="textAppearanceTitleLarge">@style/Rancho.M3.Title</item>
+        <item name="textAppearanceTitleMedium">@style/Rancho.M3.TitleMedium</item>
+        <item name="textAppearanceBodyLarge">@style/Rancho.M3.Body</item>
+        <item name="textAppearanceBodyMedium">@style/Rancho.M3.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/Rancho.M3.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/Rancho.M3.Label</item>
+        <item name="textAppearanceLabelMedium">@style/Rancho.M3.LabelMedium</item>
+
+        <item name="shapeAppearanceCornerSmall">@style/Rancho.Shape.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/Rancho.Shape.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/Rancho.Shape.Large</item>
+
+        <item name="materialButtonStyle">@style/Rancho.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Rancho.Button.Outlined</item>
+        <item name="borderlessButtonStyle">@style/Rancho.Button.Text</item>
+        <item name="textInputStyle">@style/Rancho.Input</item>
+        <item name="materialCardViewStyle">@style/Rancho.Card</item>
+        <item name="chipStyle">@style/Rancho.Chip</item>
+        <item name="toolbarStyle">@style/Rancho.Toolbar</item>
+        <item name="materialAlertDialogTheme">@style/Rancho.Dialog</item>
+        <item name="snackbarStyle">@style/Rancho.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Rancho.Snackbar.Text</item>
+        <item name="snackbarButtonStyle">@style/Rancho.Snackbar.Button</item>
+        <item name="circularProgressIndicatorStyle">@style/Rancho.Progress</item>
+        <item name="linearProgressIndicatorStyle">@style/Rancho.ProgressLinear</item>
+        <item name="popupMenuStyle">@style/Rancho.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Rancho.PopupMenu</item>
+        <item name="android:textColorPrimary">@color/grafito</item>
+        <item name="android:textColorSecondary">@color/gris_secundario</item>
+    </style>
+
+    <style name="Theme.Rancho" parent="Base.Theme.Rancho" />
+
+    <!-- Pantalla de cámara: fondo oscuro, barras claras -->
+    <style name="Theme.Rancho.Camera" parent="Theme.Rancho">
+        <item name="android:windowBackground">@color/camara_fondo</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+
+    <!-- Formas -->
+    <style name="Rancho.Shape.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+    <style name="Rancho.Shape.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Rancho.Shape.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="Rancho.Shape.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radio_tarjeta</item>
+    </style>
+    <style name="Rancho.Shape.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radio_boton</item>
+    </style>
+    <style name="Rancho.Shape.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="Rancho.Shape.TopRounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

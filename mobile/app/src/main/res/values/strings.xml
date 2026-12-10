@@ -1,0 +1,197 @@
+<resources>
+    <string name="app_name">Rancho</string>
+    <string name="app_descriptor">Planificación de abastecimiento</string>
+
+    <!-- Login -->
+    <string name="login_titulo">Iniciar sesión</string>
+    <string name="login_subtitulo">Accede con tu usuario del rancho para planificar las compras del día.</string>
+    <string name="login_usuario">Usuario</string>
+    <string name="login_contrasena">Contraseña</string>
+    <string name="login_boton">Iniciar sesión</string>
+    <string name="login_verificando">Verificando credenciales…</string>
+    <string name="login_usuario_vacio">Ingresa tu usuario</string>
+    <string name="login_contrasena_vacia">Ingresa tu contraseña</string>
+    <string name="login_credenciales_incorrectas">Usuario o contraseña incorrectos</string>
+    <string name="login_sesion_expirada">Tu sesión expiró. Inicia sesión nuevamente.</string>
+    <string name="login_pie">Gestión alimentaria · Uso institucional</string>
+    <string name="login_servidor_despertando">El servidor puede tardar unos segundos en responder la primera vez.</string>
+
+    <!-- Navegación -->
+    <string name="nav_catalogo">Catálogo</string>
+    <string name="nav_pedido">Generar pedido</string>
+    <string name="nav_historial">Historial</string>
+
+    <!-- Menú de opciones -->
+    <string name="menu_estado_servidor">Estado del servidor</string>
+    <string name="menu_acerca_de">Acerca de</string>
+    <string name="menu_cerrar_sesion">Cerrar sesión</string>
+    <string name="cerrar_sesion_titulo">¿Cerrar sesión?</string>
+    <string name="cerrar_sesion_mensaje">Se eliminarán tu sesión y el pedido en curso de este dispositivo.</string>
+    <string name="servidor_consultando">Consultando servidor…</string>
+    <string name="servidor_en_linea">Servidor en línea</string>
+    <string name="servidor_sin_respuesta">Sin respuesta del servidor</string>
+    <string name="acerca_de_mensaje">Rancho %1$s\n\nAplicación para planificar la adquisición de alimentos del rancho: catálogo de insumos, historial de menús y generación de listas de compras a partir de la confronta diaria.\n\nEl análisis de la confronta y el cálculo de materiales los realiza el servidor del rancho.\n\nFotografías de categorías: Unsplash (licencia CC0) y Wikimedia Commons (CC0).\nTipografía: IBM Plex Sans (SIL Open Font License).</string>
+
+    <!-- Catálogo -->
+    <string name="catalogo_saludo">Hola, %1$s</string>
+    <string name="catalogo_titulo">Gestión de insumos</string>
+    <string name="catalogo_categorias">Categorías</string>
+    <string name="catalogo_productos_n">%1$s productos</string>
+    <string name="catalogo_producto_1">1 producto</string>
+    <string name="catalogo_cta_titulo">Generar pedido del día</string>
+    <string name="catalogo_cta_texto">Fotografía la confronta, escribe el menú y obtén la lista de compras.</string>
+    <string name="catalogo_cta_boton">Comenzar</string>
+    <string name="catalogo_sin_categorias">No hay categorías disponibles</string>
+
+    <!-- Productos -->
+    <string name="productos_buscar">Buscar producto</string>
+    <string name="productos_resultados_n">%1$s resultados</string>
+    <string name="productos_resultado_1">1 resultado</string>
+    <string name="productos_vacio">No se encontraron productos</string>
+    <string name="productos_vacio_detalle">Prueba con otro nombre o revisa la ortografía.</string>
+    <string name="productos_ultimo_precio">Último precio</string>
+    <string name="productos_por_unidad">por %1$s</string>
+    <string name="productos_consumo">%1$s %2$s por cada 100 raciones</string>
+    <string name="productos_promedio">Promedio %1$s</string>
+    <string name="productos_actualizado">Actualizado %1$s</string>
+
+    <!-- Historial -->
+    <string name="historial_titulo">Historial de menús</string>
+    <string name="historial_subtitulo">Menús servidos y raciones registradas</string>
+    <string name="historial_raciones">%1$s raciones</string>
+    <string name="historial_vacio">Aún no hay menús registrados</string>
+    <string name="historial_n_registros">%1$s registros</string>
+
+    <!-- Detalle de menú -->
+    <string name="detalle_titulo">Detalle del menú</string>
+    <string name="detalle_total_raciones">Total de raciones</string>
+    <string name="detalle_comensales">%1$s comensales</string>
+    <string name="detalle_usar_menu">Usar este menú</string>
+    <string name="detalle_sin_contenido">Sin registro</string>
+    <string name="detalle_reemplazar_titulo">¿Reemplazar el menú actual?</string>
+    <string name="detalle_reemplazar_mensaje">El formulario de pedido ya tiene un menú escrito. Se reemplazarán desayuno, almuerzo y merienda. La fotografía se conserva.</string>
+    <string name="detalle_menu_copiado">Menú copiado al pedido</string>
+
+    <!-- Comidas -->
+    <string name="comida_desayuno">Desayuno</string>
+    <string name="comida_almuerzo">Almuerzo</string>
+    <string name="comida_merienda">Merienda</string>
+    <string name="total">Total</string>
+
+    <!-- Pedido -->
+    <string name="pedido_titulo">Generar pedido</string>
+    <string name="pedido_subtitulo">Completa las tres etapas para calcular la lista de compras.</string>
+    <string name="pedido_etapa_1">Etapa 1</string>
+    <string name="pedido_etapa_2">Etapa 2</string>
+    <string name="pedido_etapa_3">Etapa 3</string>
+    <string name="pedido_confronta">Confronta del día</string>
+    <string name="pedido_confronta_ayuda">Fotografía la confronta o indica manualmente el número de comensales.</string>
+    <string name="pedido_capturar">Capturar documento</string>
+    <string name="pedido_galeria_completo">Elegir de la galería</string>
+    <string name="pedido_galeria">Galería</string>
+    <string name="pedido_retomar">Retomar</string>
+    <string name="pedido_eliminar_foto">Eliminar</string>
+    <string name="pedido_foto_lista">Confronta lista para enviar</string>
+    <string name="pedido_foto_detalle">JPEG optimizado · %1$s × %2$s px · %3$s KB</string>
+    <string name="pedido_o">o</string>
+    <string name="pedido_comensales">Comensales manuales</string>
+    <string name="pedido_comensales_ayuda">Úsalo si no tienes la fotografía o no es legible.</string>
+    <string name="pedido_menu">Menú del día</string>
+    <string name="pedido_menu_ayuda">Escribe al menos una comida. Puedes copiar un menú desde el historial.</string>
+    <string name="pedido_desayuno_hint">Platos, guarniciones y bebidas del desayuno</string>
+    <string name="pedido_almuerzo_hint">Platos, guarniciones y bebidas del almuerzo</string>
+    <string name="pedido_merienda_hint">Platos, guarniciones y bebidas de la merienda</string>
+    <string name="pedido_generar_titulo">Generar lista</string>
+    <string name="pedido_generar_ayuda">El servidor analizará la confronta y calculará cantidades, precios y presupuesto.</string>
+    <string name="pedido_generar">Generar lista de compras</string>
+    <string name="pedido_error_menu">Escribe al menos una comida del menú</string>
+    <string name="pedido_error_fuente">Agrega la fotografía de la confronta o los comensales manuales</string>
+    <string name="pedido_error_comensales">Ingresa un número entero mayor que cero</string>
+    <string name="pedido_error_foto">No se pudo preparar la fotografía. Inténtalo nuevamente.</string>
+    <string name="pedido_procesando">Generando lista de compras</string>
+    <string name="pedido_procesando_detalle">Analizando confronta y calculando materiales</string>
+    <string name="pedido_procesando_nota">Este proceso puede tardar hasta un minuto.</string>
+    <string name="pedido_error_titulo">No se pudo generar la lista</string>
+    <string name="pedido_error_conservado">Tus datos se conservaron. Puedes intentarlo nuevamente.</string>
+    <string name="pedido_preparando_foto">Preparando fotografía…</string>
+    <string name="pedido_eliminar_foto_titulo">¿Eliminar la fotografía?</string>
+    <string name="pedido_eliminar_foto_mensaje">Deberás capturarla de nuevo o indicar los comensales manualmente.</string>
+    <string name="pedido_limpiar_titulo">¿Limpiar formulario y foto actual?</string>
+    <string name="pedido_limpiar_mensaje">Se detectó una sacudida del teléfono. Se borrarán el menú, los comensales y la fotografía.</string>
+    <string name="pedido_limpiado">Formulario limpio</string>
+    <string name="limpiar">Limpiar</string>
+
+    <!-- Sensores -->
+    <string name="sensores_titulo">Sensores de captura</string>
+    <string name="sensores_acelerometro">Acelerómetro · m/s²</string>
+    <string name="sensores_giroscopio">Giroscopio · rad/s</string>
+    <string name="sensores_nivelado">Nivelado para capturar</string>
+    <string name="sensores_inclinado">Nivela el teléfono para mejor lectura</string>
+    <string name="sensores_estable">Estable</string>
+    <string name="sensores_movimiento">Movimiento detectado</string>
+    <string name="sensores_sin_acelerometro">Acelerómetro no disponible en este dispositivo</string>
+    <string name="sensores_sin_giroscopio">Giroscopio no disponible</string>
+    <string name="sensores_agitar">Agita el teléfono para limpiar el formulario</string>
+    <string name="sensores_eje">%1$s</string>
+
+    <!-- Cámara -->
+    <string name="camara_titulo">Escanear confronta</string>
+    <string name="camara_instruccion">Coloca la confronta sobre una superficie plana y encuádrala dentro del marco.</string>
+    <string name="camara_capturar">Capturar</string>
+    <string name="camara_flash">Flash</string>
+    <string name="camara_usar_foto">Usar fotografía</string>
+    <string name="camara_revisar">Revisa que el texto sea legible</string>
+    <string name="camara_no_disponible">No se pudo iniciar la cámara de este dispositivo.</string>
+    <string name="camara_error_captura">No se pudo tomar la fotografía. Inténtalo nuevamente.</string>
+    <string name="permiso_camara_titulo">Permiso de cámara necesario</string>
+    <string name="permiso_camara_mensaje">Rancho necesita la cámara para fotografiar la confronta. También puedes elegir una imagen de la galería o indicar los comensales manualmente.</string>
+    <string name="permiso_camara_denegado">El permiso de cámara está desactivado. Puedes activarlo desde la configuración de la aplicación, o bien elegir una imagen de la galería o indicar los comensales manualmente.</string>
+    <string name="permiso_conceder">Conceder permiso</string>
+    <string name="permiso_configuracion">Abrir configuración</string>
+
+    <!-- Resultados -->
+    <string name="resultado_titulo">Lista de compras</string>
+    <string name="resultado_presupuesto">Presupuesto estimado</string>
+    <string name="resultado_materiales">Materiales</string>
+    <string name="resultado_raciones">Raciones</string>
+    <string name="resultado_comensales">Comensales por comida</string>
+    <string name="resultado_resumen_ia">Resumen del análisis</string>
+    <string name="resultado_ver_mas">Ver más</string>
+    <string name="resultado_ver_menos">Ver menos</string>
+    <string name="resultado_advertencias">Advertencias</string>
+    <string name="resultado_lista">Lista de materiales</string>
+    <string name="resultado_buscar">Filtrar materiales</string>
+    <string name="resultado_todas">Todas</string>
+    <string name="resultado_avance">%1$s de %2$s adquiridos</string>
+    <string name="resultado_cantidad">Cantidad</string>
+    <string name="resultado_precio_unitario">%1$s / %2$s</string>
+    <string name="resultado_subtotal">Subtotal</string>
+    <string name="resultado_compartir">Compartir lista</string>
+    <string name="resultado_sin_materiales">El servidor no devolvió materiales para este menú</string>
+    <string name="resultado_sin_coincidencias">Ningún material coincide con el filtro</string>
+    <string name="resultado_generado">Generado el %1$s</string>
+    <string name="resultado_compartir_selector">Compartir lista de compras</string>
+
+    <!-- Estados y errores -->
+    <string name="cargando">Cargando…</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="reemplazar">Reemplazar</string>
+    <string name="volver">Volver</string>
+    <string name="error_conexion">No se pudo conectar con el servidor</string>
+    <string name="error_conexion_detalle">Revisa tu conexión a internet e inténtalo nuevamente.</string>
+    <string name="error_tiempo">El servidor tardó demasiado en responder</string>
+    <string name="error_tiempo_detalle">Puede estar iniciándose. Espera unos segundos y vuelve a intentarlo.</string>
+    <string name="error_no_autorizado">Tu sesión no es válida. Inicia sesión nuevamente.</string>
+    <string name="error_prohibido">Tu usuario no tiene permiso para esta acción.</string>
+    <string name="error_solicitud">El servidor rechazó la solicitud.</string>
+    <string name="error_validacion">Los datos enviados no son válidos. Revisa el formulario.</string>
+    <string name="error_servidor">El servidor tuvo un problema (código %1$d). Inténtalo más tarde.</string>
+    <string name="error_vacio">El servidor no devolvió información.</string>
+    <string name="error_formato">La respuesta del servidor no tiene el formato esperado.</string>
+    <string name="error_desconocido">Ocurrió un error inesperado.</string>
+    <string name="error_titulo">Algo salió mal</string>
+</resources>

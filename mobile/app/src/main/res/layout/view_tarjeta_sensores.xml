@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta compacta de sensores: nivelador, estabilidad y valores en tiempo real -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_campo_menu"
+    android:orientation="vertical"
+    android:padding="@dimen/space_3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.toscano.rancho.sensors.NivelView
+            android:id="@+id/nivel"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_3"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sensores_titulo"
+                android:textAppearance="@style/Rancho.Text.Label" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_1"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/puntoNivel"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="@drawable/bg_punto_estado" />
+
+                <TextView
+                    android:id="@+id/textoNivel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_2"
+                    android:layout_weight="1"
+                    android:textAppearance="@style/Rancho.Text.TitleSmall"
+                    android:textSize="14sp"
+                    tools:text="Nivelado para capturar" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/puntoEstabilidad"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="@drawable/bg_punto_estado" />
+
+                <TextView
+                    android:id="@+id/textoEstabilidad"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_2"
+                    android:layout_weight="1"
+                    android:textAppearance="@style/Rancho.Text.BodySmall"
+                    android:textColor="@color/grafito"
+                    tools:text="Estable" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        style="@style/Rancho.Divisor"
+        android:layout_marginTop="@dimen/space_3"
+        android:background="@color/verde_salvia" />
+
+    <!-- Valores -->
+    <TextView
+        android:id="@+id/tituloAcelerometro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_3"
+        android:text="@string/sensores_acelerometro"
+        android:textAppearance="@style/Rancho.Text.Label"
+        android:textSize="10sp" />
+
+    <LinearLayout
+        android:id="@+id/filaAcelerometro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/ax"
+            style="@style/Rancho.ValorSensor"
+            tools:text="X  0.12" />
+
+        <TextView
+            android:id="@+id/ay"
+            style="@style/Rancho.ValorSensor"
+            tools:text="Y  -0.30" />
+
+        <TextView
+            android:id="@+id/az"
+            style="@style/Rancho.ValorSensor"
+            tools:text="Z  9.79" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tituloGiroscopio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_2"
+        android:text="@string/sensores_giroscopio"
+        android:textAppearance="@style/Rancho.Text.Label"
+        android:textSize="10sp" />
+
+    <LinearLayout
+        android:id="@+id/filaGiroscopio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/gx"
+            style="@style/Rancho.ValorSensor"
+            tools:text="X  0.00" />
+
+        <TextView
+            android:id="@+id/gy"
+            style="@style/Rancho.ValorSensor"
+            tools:text="Y  0.01" />
+
+        <TextView
+            android:id="@+id/gz"
+            style="@style/Rancho.ValorSensor"
+            tools:text="Z  0.00" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/avisoSensores"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_2"
+        android:drawablePadding="@dimen/space_1"
+        android:text="@string/sensores_agitar"
+        android:textAppearance="@style/Rancho.Text.BodySmall"
+        android:textSize="12sp" />
+</LinearLayout>
