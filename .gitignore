@@ -1,0 +1,59 @@
+# Configuracion local
+local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Compilacion y caches
+build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.log
+*.tmp
+*.temp
+*.swp
+
+# Paquetes generados
+*.apk
+*.aab
+*.ap_
+*.dex
+*.zip
+*.rar
+*.7z
+
+# Llaves, firmas y secretos
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.der
+keystore.properties
+signing.properties
+google-services.json
+.env
+.env.*
+*.env
+secrets.properties
+credentials*.json
+*token*.txt
+
+# Fotografias de confrontas y archivos personales
+confrontas/
+fotos_confronta/
+**/confronta_*.jpg
+**/confronta_*.jpeg
+**/confronta_*.png
+*.heic
+personal/
+
+# Backend (entorno local del companero)
+__pycache__/
+*.pyc
+.venv/
+venv/
